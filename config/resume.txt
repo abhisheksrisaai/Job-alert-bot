@@ -1,59 +1,65 @@
 ABHISHEK SRI SAAI K P
-abhishek.srisaai@gmail.com | +91 63644 36444 | github | in linkedin
-Professional Summary
-Final-year Electronics & Computer Engineering student at VIT Chennai with hands-on experience in AI-assisted software
-engineering, full-stack application development, Playwright test automation, and Retrieval-Augmented Generation (RAG)
-systems. Skilled at building scalable AI applications using FastAPI, React, LLMs, and vector databases, with practical
-exposure to Agile SDLC, CI/CD, and modern engineering workflows through internship and independent project work.
-Passionate about Software Engineering, AI Engineering, and intelligent automation, with a strong track record of shipping
-production-style tools rather than purely academic exercises.
-Education
-Vellore Institute of Technology, Chennai Bachelor of Technology in Electronics & Computer Engineering Experience
-Expected May 2027
-CGPA: 7.39 / 10
-Procify Innovations Pvt. Ltd. Software Development & QA Intern May 2026 – Jun 2026
-Bengaluru, India
-• Collaborated across two Agile SDLC sprint iterations with developers and QA engineers throughout development, testing, and
-release cycles.
-• DevelopedandmaintainedPlaywrightautomationscriptsusingJavaScriptforenterpriselow-codeapplications,improvingtesting
-efficiency and software quality.
-• Performed unit, functional, regression, and defect validation testing, debugging production issues and reviewing automation test
-cases.
-• Built a CAB Management System using Procify’s low-code platform while applying SQL/database fundamentals for workflow
-automation and backend data validation.
-• Leveraged GitHub Copilot, ChatGPT, and Claude for AI-assisted development, debugging, and prompt engineering, and worked
-with Git, Bitbucket, and CI/CD concepts.
-Projects
-ContractGuard – AI-Powered Contract Risk Analysis [Live Demo] [GitHub] Jul 2026
-FastAPI • React • Groq • RAG • Qdrant
-• Developedafull-stackapplicationusingFastAPI,React, GroqLLM,andQdrantVectorDatabaseforclause-levelcontract
-risk analysis and semantic document understanding.
-• ImplementedRetrieval-AugmentedGeneration(RAG)forintelligentclausecomparison, AI-poweredcontractQ&A,vector
-search, and contextual legal recommendations.
-• Built automated PDF extraction, AI-driven risk scoring, and downloadable report generation using PyMuPDF, pdfplumber,
-Jinja2, and WeasyPrint; deployed using Docker, Render, and Vercel.
-AutoHeal QA – AI-Powered Self-Healing Playwright Framework [GitHub] Jul 2026
-Playwright • TypeScript • Multi-Agent LLM Orchestration
-• Engineered a self-healing automation framework using Playwright and TypeScript, enabling autonomous recovery of broken
-UI locators during end-to-end testing.
-• Designed a multi-agent architecture consisting of Planner, Executor, and Healer agents integrated with DeepSeek, Kimi, and
-Qwen models, achieving 100% self-healing success with 95% average AI confidence.
-Resource-Efficient Transformer Architecture May 2025
-Python • PyTorch • Transformers
-• Applied pruning and quantization techniques to reduce model memory usage by 52% and improve CPU inference speed by
-33%.
-• BenchmarkedmodelperformanceagainstMobileBERTandDistilBERTtoevaluatedeploymentsuitabilityforresource-constrained
-environments.
-Technical Skills
-Languages: Java, Python, JavaScript, TypeScript, SQL
-Frameworks & Libraries: FastAPI, React, Playwright, PyTorch, Scikit-learn, XGBoost
-AI / LLM: OpenAI, Groq, Claude, Gemini, Llama, RAG, Prompt Engineering, Vector Search
-Databases: MySQL, Qdrant
-Cloud & DevOps: Microsoft Azure, AWS, Docker, Git, GitHub, GitHub Actions, Bitbucket, Render, Vercel, CI/CD
-Software Engineering: REST APIs, OOP, DSA, SDLC, Agile, Code Review, Unit/Functional/Regression Testing
-Developer Tools: VS Code, Postman, Power Apps, Power Automate
-Certifications
-• Microsoft Azure Fundamentals (AZ-900)
-• Microsoft Power Platform Fundamentals (PL-900)
-• Building with the Claude API • Claude Code in Action • AI Fluency Framework & Foundations • Introduction to Model
-Context Protocol (MCP)
+Bengaluru, India | abhishek.srisaai@gmail.com | github.com/abhisheksrisaai | linkedin.com/in/abhisheksrisaai | abhisheksrisaai.github.io
+
+PROFESSIONAL SUMMARY
+Final-year Electronics & Computer Engineering student at VIT Chennai shipping LLM agents and APIs: 3-agent TypeScript framework
+with tool calling, evals, cited RAG over 1,259 page chunks, and contract-risk analysis with review gating. Writes Python with async
+FastAPI REST APIs, SQL, Docker/CI/CD, Git reviews; benchmarks latency, cost, reliability. Co-authored paper (arXiv:2501.00042).
+Seeking AI / LLM Engineer roles (Remote; full-time from May 2027).
+
+EDUCATION
+Vellore Institute of Technology, Chennai Aug 2023 - May 2027
+Bachelor of Technology in Electronics & Computer Engineering CGPA: 7.39 / 10.0
+
+EXPERIENCE
+Software Development Intern - Procify Innovations Pvt. Ltd. May 2026 - Jun 2026
+Bengaluru, India | JavaScript | Python | Node.js | React | Playwright | In-house Low-Code Platform | SQL | Git | Bitbucket | CI/CD
+- Built and shipped an end-to-end internal transport request management application on the company's in-house low-code/no-code
+  platform, from design to a working, deployed system.
+- Developed 25+ End-to-End (E2E) Playwright test cases in JavaScript plus Python validation scripts over 2 Agile sprints,
+  tracking defect and regression rates and writing root-cause debugging reports on recurring failures.
+- Contributed to development, debugging, and test-case code reviews using Git and Bitbucket within CI/CD workflows, leveraging
+  AI-assisted tools including GitHub Copilot and Claude.
+
+PROJECTS
+Capital Screener - Private-Markets Deal Screening & RAG Platform [Live Demo] [GitHub]
+FastAPI (async) | React | SQLite | Qdrant | Groq LLMs | PyMuPDF | pytest | GitHub Actions | Docker | Render / Vercel
+- Full-stack screening platform ranking 18 BSE-listed SMEs with an explainable 40/30/30 growth-scale-risk engine and per-company
+  KPI dashboards; RAG index of 1,259 page chunks, including 943 pages of real annual reports.
+- Automated weekday GitHub Actions ingestion (~4.5 min/run) into SQLite + Qdrant; RAG filing Q&A with cited sources at 4.69
+  ms average retrieval latency (vector store chosen after evaluating pgvector, Pinecone, and Chroma).
+- Structured-output investment memo generation with multi-model LLM fallback chains; a 30-question pytest citation eval gated
+  in CI scored 15/15 on generated filing summaries but 3/15 on real annual reports, which set the next fix: SQL-first answers
+  for numerical questions.
+
+ContractGuard - AI-Powered Contract Risk Analysis [Live Demo] [GitHub]
+FastAPI | React | Groq LLMs | RAG | Qdrant | PyMuPDF / pdfplumber | Jinja2 / WeasyPrint | Docker | Render / Vercel
+- Clause-level contract risk analyzer: dual-parser PDF ingestion (PyMuPDF + pdfplumber), RAG over a 50-clause fair-clause
+  library in Qdrant, cited contextual Q&A, and WeasyPrint PDF reports in ~45 seconds per contract.
+- Measured on 3 contracts (30 hand-labeled clauses): 100% high-risk recall (gpt-oss-120b) against a recall gate of >=0.85, with
+  human-review flags below confidence 60; deployed via Docker on Render + Vercel.
+
+AutoHeal QA - Self-Healing Playwright Framework with Multi-Agent LLMs [GitHub]
+Playwright | TypeScript | Multi-Agent Orchestration (LangChain / LangGraph patterns) | DeepSeek V4 Pro / Kimi K3 / Qwen3.7 Max
+- Engineered a 3-agent (Planner / Executor / Healer) self-healing framework with DOM accessibility snapshots and a knowledge-base
+  cache (1 ms hits, 80% rate): 8 of 8 demo scenarios healed at 95% average confidence and 38/48 strict recoveries vs
+  0/48 baseline on the 48-run heal-bench matrix.
+- A/B evaluated 3 LLM providers across 48 live Chromium runs: Qwen3.7 Max (14/16), Kimi K3 (12/16, fastest at 18.4 s),
+  DeepSeek V4 Pro (12/16, ~$0.03), with heal-depth caps and 120 s timeouts in CI.
+
+ACHIEVEMENTS
+- Co-authored research paper [arXiv:2501.00042]: Resource-Efficient Transformer Architecture: Optimizing Memory and Execution
+  Time for Real-Time Applications - 52% memory reduction and 33% faster execution via embedding halving, parameter
+  pruning, and quantization, benchmarked against MobileBERT and DistilBERT.
+
+TECHNICAL SKILLS
+Languages: Python, Java, JavaScript, TypeScript
+Databases: MySQL, PostgreSQL, SQLite, Qdrant
+AI & LLM: RAG, LLM Agents (LangChain, LangGraph), Vector Search, Prompt Engineering, Tool Calling, LLM Evaluation
+Data & ML: PyTorch, Scikit-learn, pandas, NumPy
+Backend & Testing: FastAPI, REST APIs, React, Playwright, E2E Test Automation, pytest
+Cloud & DevOps: Docker, Docker Compose, GitHub Actions, CI/CD, Render, Vercel, Git, Bitbucket
+Low-Code Platform & BI: Microsoft Power Platform (Power Apps, Power Automate), Procify, Power BI
+
+CERTIFICATIONS
+Microsoft Azure Fundamentals (AZ-900) | Microsoft Power Platform Fundamentals (PL-900) | Building with the Claude API | Intro to MCP
